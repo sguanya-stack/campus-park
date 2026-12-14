@@ -71,7 +71,7 @@ model ParkingSpot {
 
 model Reservation {
   id          String            @id @default(cuid())
-  userId      String            // 配合 Supabase Auth 的 UUID
+  userId      String            // UUID, compatible with Supabase Auth
   spotId      String
   startTime   DateTime
   endTime     DateTime

@@ -219,10 +219,10 @@ async function main() {
   const [uc, rc, lc] = await Promise.all([
     prisma.appUser.count(), prisma.reservation.count(), prisma.searchLog.count()
   ]);
-  console.log(`\n✅ 完成！`);
-  console.log(`   用户总数:    ${uc}`);
-  console.log(`   预约总数:    ${rc}`);
-  console.log(`   搜索日志:    ${lc}`);
+  console.log(`\n✅ Done!`);
+  console.log(`   Users:         ${uc}`);
+  console.log(`   Reservations:  ${rc}`);
+  console.log(`   Search logs:   ${lc}`);
 }
 
 main().catch(console.error).finally(() => prisma.$disconnect());
